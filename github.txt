@@ -1,0 +1,21 @@
+git là phầm mềm để quản lý mã nguồn
+GitHub lưu trữ đám mây
+Quản lý git gồm 2 phần chính: - local (máy tính của mình)
+			      - Remote (lưu code)
+trong Local gồm working directory và staging Area và .git directory 
+
+Trong GitHub có HTTPS và SSH - điểm chung là xác thực bạn là ai
+			     - HTTPS xác thực phải nhập passwork, SSH Cấu hình sẵn không cần xác thực
+
+Các lệnh trong git:
+- git add. là đưa dữ lieu vào vùng chờ tức là đi từ working Directory sang staging Area
+- git commit là lưu lại thay đổi tức là đi từ staging Area sang .git directory
+- git push là đẩy code từ máy lên nơi lưu trữ ( Local -> remote )
+- git clone lấy code về
+- git init khởi tạo dự án
+- git pull kéo code mới về
+- git checkout -b ten tạo nhánh
+- git branch kiểm tra nhánh
+- git checkout đôi nhánh
+- git merge làm với các nhánh riêng lẻ
+- gitignore muốn đẩy code lên git những k muốn đẩy lên hết 
